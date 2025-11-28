@@ -1,0 +1,9 @@
+torch
+torchvision
+fastapi
+pillow
+uvicorn
+pyngrok
+nest_asyncio
+python-multipart
+
